@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Nordfärd</title>
+  <meta name="description" content="Book a Nordfärd voyage or ask us anything." />
+  <link rel="canonical" href="https://temidayoxyz.github.io/nordfard/contact.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker">Contact</p>
+        <h1>Bookings, questions,<br />waiting lists</h1>
+        <p class="lede">The 2027 season opens in October. Join the waiting list for a voyage, or write to us with any question — we read everything ourselves.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info rv">
+            <dl>
+              <div class="row">
+                <dt>Office</dt>
+                <dd>Packhusplatsen 2<br />411 13 Göteborg<br />Sweden</dd>
+              </div>
+              <div class="row">
+                <dt>Email</dt>
+                <dd><a href="mailto:hej@nordfard.se">hej@nordfard.se</a></dd>
+              </div>
+              <div class="row">
+                <dt>Bookings</dt>
+                <dd><a href="mailto:bokning@nordfard.se">bokning@nordfard.se</a></dd>
+              </div>
+              <div class="row">
+                <dt>Season 2027</dt>
+                <dd>Booking opens in October 2026<br />Voyages sell out most years</dd>
+              </div>
+            </dl>
+          </div>
+
+          <form class="contact-form rv" id="contactForm" aria-label="Contact form">
+            <div>
+              <label for="cf-name">Name</label>
+              <input id="cf-name" type="text" required autocomplete="name" />
+            </div>
+            <div>
+              <label for="cf-email">Email</label>
+              <input id="cf-email" type="email" required autocomplete="email" />
+            </div>
+            <div>
+              <label for="cf-type">Topic</label>
+              <select id="cf-type">
+                <option value="waiting">Join a voyage waiting list</option>
+                <option value="booking">Booking question</option>
+                <option value="press">Press</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" placeholder="Which voyage, and when?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-solid" style="justify-self:start">Send message</button>
+            <p class="form-note">We reply within two working days.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="siteFooter"></footer>
+  <script type="module" src="/src/pages/contact.js"></script>
+</body>
+</html>
