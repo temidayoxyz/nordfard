@@ -9,7 +9,7 @@ Nordfärd is a fictional expedition cruise company running small voyages along t
 ## Design Direction
 
 - **Visual style**: Polar expedition — deep blue, ice, gold
-- **Typography**: Libre Caslon Display (serif) + Inter (body)
+- **Typography**: Libre Caslon Display (serif) + Figtree (body)
 - **Palette**: Polar `#0E2233`, Ice `#DDE8EE`, Gold `#E8B93A`
 - **Imagery**: Photography-led — icebergs, ships, puffins, aurora (Pexels, stored locally)
 - **Motion**: Scroll reveals, hover zooms

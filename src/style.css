@@ -70,14 +70,6 @@ ul { list-style: none; }
   padding-right: var(--pad);
 }
 
-.kicker {
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.24em;
-  color: var(--gold);
-  margin-bottom: 1rem;
-}
-
 .lede {
   font-size: 1.02rem;
   color: #A9BBC6;
@@ -567,8 +559,6 @@ ul { list-style: none; }
   padding-bottom: clamp(4rem, 8vw, 7rem);
 }
 
-.band-copy .kicker { color: #F0CE6A; }
-
 .band-copy h2 {
   font-family: var(--serif);
   font-weight: 400;
@@ -591,8 +581,6 @@ ul { list-style: none; }
   margin: 0 auto;
   text-align: center;
 }
-
-.section-ice .kicker { color: #8F6E14; }
 
 .quote-strip blockquote {
   font-family: var(--serif);
@@ -647,8 +635,6 @@ ul { list-style: none; }
   margin: 0 auto;
   text-align: center;
 }
-
-.section-dark .kicker { color: var(--gold); }
 
 .cta-panel h2 {
   font-family: var(--serif);
@@ -777,7 +763,7 @@ ul { list-style: none; }
 
 .footer-copy {
   font-size: 0.75rem;
-  color: #5C7180;
+  color: #84939E;
 }
 
 .gh-link {
