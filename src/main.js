@@ -94,7 +94,7 @@ export function renderFooter() {
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2026 Nordfärd Expeditions AB · Göteborg</span>
+      <span class="footer-copy">© 2026 Nordfärd Expeditions AB, Göteborg</span>
       <a class="gh-link" href="https://github.com/temidayoxyz/nordfard" target="_blank" rel="noopener noreferrer" aria-label="Nordfärd on GitHub">
         ${GH_ICON} temidayoxyz/nordfard
       </a>
