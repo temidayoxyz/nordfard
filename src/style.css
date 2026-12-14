@@ -1000,3 +1000,69 @@ ul { list-style: none; }
 .contact-form textarea { min-height: 130px; resize: vertical; }
 
 .form-note { font-size: 0.78rem; color: #84939E; }
+
+/* Homepage hero redesign: route line over sea band (homepage only) */
+.hero.hero--route {
+  display: block;
+  min-height: 0;
+  background: var(--polar);
+  padding-top: calc(68px + clamp(2.5rem, 6vw, 4.5rem));
+  overflow: visible;
+}
+.hero.hero--route::after { display: none; }
+.hero.hero--route .hero-copy { padding-bottom: 0; }
+.hero.hero--route .hero-copy h1 { font-size: clamp(2.9rem, 6.5vw, 5.4rem); max-width: 14ch; }
+.hero.hero--route .hero-copy .lede { max-width: 52ch; }
+.hero.hero--route .hero-route { margin-top: clamp(2.5rem, 5vw, 4rem); }
+.hero.hero--route .route-line {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  list-style: none;
+}
+.hero.hero--route .route-line::before {
+  content: '';
+  position: absolute;
+  top: 7px;
+  left: 12%;
+  right: 12%;
+  height: 2px;
+  background: var(--gold);
+}
+.hero.hero--route .route-line li { position: relative; min-width: 0; }
+.hero.hero--route .route-line a {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  min-height: 44px;
+  padding: 0 1rem 0.5rem 0;
+  color: var(--ice);
+}
+.hero.hero--route .route-line a:hover strong { color: var(--gold); }
+.hero.hero--route .route-node {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--polar);
+  border: 3px solid var(--gold);
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+}
+.hero.hero--route .route-date { font-size: 0.92rem; line-height: 1.4; color: var(--gold); font-variant-numeric: tabular-nums; }
+.hero.hero--route .route-line strong { font-family: var(--serif); font-size: 1.3rem; font-weight: 400; line-height: 1.15; transition: color 0.2s ease; }
+.hero.hero--route .hero-media {
+  position: relative;
+  margin-top: clamp(2rem, 4vw, 3rem);
+  height: clamp(260px, 38vh, 420px);
+  overflow: hidden;
+}
+.hero.hero--route .hero-media img { width: 100%; height: 100%; object-fit: cover; filter: saturate(0.95); }
+@media (max-width: 700px) {
+  .hero.hero--route .route-line { grid-template-columns: 1fr; gap: 0.25rem; }
+  .hero.hero--route .route-line::before { top: 12px; bottom: 24px; left: 7px; right: auto; width: 2px; height: auto; }
+  .hero.hero--route .route-line a { padding: 0.4rem 0 0.9rem 2rem; }
+  .hero.hero--route .route-node { position: absolute; left: 0; top: 0.55rem; }
+  .hero.hero--route .hero-media { height: 240px; }
+}
